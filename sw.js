@@ -1,8 +1,8 @@
 /* 中医外科学 · Service Worker（离线优先；核心与导图分缓存）
- * 版本：1.0.0　核心 19 项　导图 197 项
+ * 版本：1.1　核心 19 项　导图 197 项
  * 本文件由 build_pwa.py 生成，勿手改。
  */
-const CORE = 'zwk-zhongyiwai-v1.0.0';
+const CORE = 'zwk-zhongyiwai-v1.1';
 const IMG = 'zwk-zhongyiwai-img-e5f7fd1c11';
 const CORE_ASSETS = [
   "./app.css",
