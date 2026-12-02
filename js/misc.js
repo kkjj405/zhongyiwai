@@ -1,4 +1,4 @@
-/* 中医外科学 · 首页 / 搜索 / 收藏 / 我的 / 关于 / 打赏 */
+
 (function () {
   'use strict';
   var Z = window.WK, UI = window.WK_UI;
@@ -9,7 +9,6 @@
     '本程序内容基于中国中医药出版社《中医外科学》（第六版），仅供学习使用，不提供临床诊疗指导；用药请遵医嘱。',
     '教材卡片按「章 → 病证」折叠目录整理，每张病证卡内按【病因病机】【辨病】【治疗】【预防调护】分页，左右滑动或点页签翻页。',
     '原书插图与鉴别表以扫描裁图保留，可点开放大。',
-    '制作不易，若觉得有用可以分享给同学；也可以去「我的 → 赞赏支持」给作者一点鼓励，完全自愿。'
   ];
 
   /* 封面装饰线稿：银针 + 药捻 + 膏药贴（自己画的，纯装饰） */
@@ -228,8 +227,7 @@
       '<span class="li-s">笔记 / 收藏 / 草稿 / 练习记录</span></span><button class="btn xs danger" id="clr">清空</button></div></div>');
     h.push('<div class="card list"><a class="li" href="#/about"><span class="li-ic">' + icon('list') + '</span>' +
       '<span class="grow"><span class="li-t">关于</span><span class="li-s">数据来源与免责声明</span></span><span class="at-go">›</span></a>' +
-      '<a class="li" href="#/tip"><span class="li-ic">' + icon('tip') + '</span><span class="grow"><span class="li-t">赞赏支持</span>' +
-      '<span class="li-s">自愿 · 随意</span></span><span class="at-go">›</span></a></div>');
+      '</div>');
     main.innerHTML = h.join('');
     main.querySelector('#upd-btn').onclick = function () { checkUpdate(main); };
     main.querySelector('#upd-hard').onclick = function () { hardRefresh(main); };
@@ -440,17 +438,10 @@
       '本机记录（笔记 / 收藏 / 编辑 / 练习草稿）只保存在设备本地，可在「我的」里导出备份。</p></div>';
   }
 
-  function renderTip(main) {
-    UI.header({ title: '赞赏支持', back: true });
-    main.innerHTML = '<div class="card tip-card"><p class="tip-t serif">制作不易，如果觉得有用的话，可以给作者一点赞赏嘛，多少都是可以的，一块钱也是爱，' +
-      '当然没有打赏也是可以的，支持分享，支持白嫖，大家都是医学生，不必为难</p>' +
-      '<div class="qr-wrap"><img src="qr.jpg" alt="赞赏码" class="qr-img" onclick="UI.lightbox(this.getAttribute(\'src\'))"></div><p class="tiny dim center">微信 / 支付宝 扫码 · 完全自愿</p></div>';
-  }
 
   UI.VIEWS.home = renderHome;
   UI.VIEWS.fav = renderFav;
   UI.VIEWS.search = renderSearch;
   UI.VIEWS.me = renderMe;
   UI.VIEWS.about = renderAbout;
-  UI.VIEWS.tip = renderTip;
 })();
